@@ -92,7 +92,7 @@ pub enum Commands {
     /// discard all uncommited changes
     Reset,
     /// manage git tags
-    #[command(visible_alias = "t")]
+    #[command(visible_aliases = ["t", "tags"])]
     Tag {
         #[command(subcommand)]
         command: TagCommand,
